@@ -9,3 +9,4 @@ Welcome to the PV247--Event-planner wiki!
   * except when we need help and it needs to be said through messenger
 * we use messenger for communication
 * we **discuss**
+* we are **the best**!
