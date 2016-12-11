@@ -1,12 +1,15 @@
 * edit vote
-* edit place/time
 * tests
-* validate there is at least one time per place
+* edit place/time
 * redirect from addPlaces at the end
 * remove votes page
 * make add places prettier
 * make create page prettier
 * make show created event prettier
+
+### In progress:
+* validate there is at least one time per place
+* add another time
 
 ### Done:
 
