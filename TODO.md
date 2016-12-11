@@ -4,6 +4,9 @@
 * validate there is at least one time per place
 * redirect from addPlaces at the end
 * remove votes page
+* make add places prettier
+* make create page prettier
+* make show created event prettier
 
 ### Done:
 
