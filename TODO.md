@@ -7,10 +7,10 @@
 
 ### Done:
 
-* **remove program.cs from foursquare service**
-* **remove about page**
-* **remove not used properties/methods**
-* **check comments**
-* **check coding rules**
-* **remove program.cs from foursquare service**
-* **remove about page**
+* remove program.cs from foursquare service
+* remove about page
+* remove not used properties/methods
+* check comments
+* check coding rules
+* remove program.cs from foursquare service
+* remove about page
