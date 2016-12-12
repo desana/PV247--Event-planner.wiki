@@ -19,5 +19,3 @@
 * check coding rules
 * remove program.cs from foursquare service
 * remove about page
-
-* -redirect from addPlaces at the end-
