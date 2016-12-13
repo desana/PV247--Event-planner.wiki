@@ -1,16 +1,16 @@
-* edit vote
+* remove votes page
+
+### Might not happen:
 * tests
 * edit place/time
-* remove votes page
+
+### Done:
+
 * make add places prettier
 * make create page prettier
 * make show created event prettier
 * remove create test event button
-
-### In progress:
-
-### Done:
-
+* edit vote
 * validate there is at least one time per place
 * add another time
 * remove program.cs from foursquare service
