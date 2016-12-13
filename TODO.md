@@ -5,6 +5,7 @@
 * make add places prettier
 * make create page prettier
 * make show created event prettier
+* remove create test event button
 
 ### In progress:
 
