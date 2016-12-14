@@ -1,5 +1,3 @@
-* remove votes page
-
 ### Might not happen:
 * tests
 * edit place/time
